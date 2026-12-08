@@ -1,1 +1,546 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ASIABNC Brand Portfolio</title><body style="font-family:system-ui;display:grid;place-items:center;height:100vh;margin:0;color:#333"><p>ASIABNC India Brand Portfolio — preparing…</p></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F2F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101014" media="(prefers-color-scheme: dark)">
+<meta name="description" content="ASIABNC India Brand Portfolio 2026 — K-beauty brands for the Indian market, arranged by category: hair care, skincare, makeup, derma and beauty devices.">
+<title>ASIABNC · India Brand Portfolio 2026</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#F2F4F6;--card:#FFFFFF;--ink:#191F28;--ink2:#333D4B;--sub:#4E5968;--sub2:#6B7684;--mute:#8B95A1;--mute2:#B0B8C1;
+  --line:#E5E8EB;--line2:#F2F4F6;--fill:#F2F4F6;--fill2:#F9FAFB;--tile:#F4F5F7;
+  --accent:#7F9265;--accent2:#66794F;--accentbg:#EFF3EA;--accentink:#4F6238;
+  --amber:#B8770E;--amberbg:#FDF3E3;--green:#0C8A5B;--greenbg:#E7F6EF;
+  --gray:#6B7684;--graybg:#F0F2F4;
+  --sh:0 1px 2px rgba(0,27,55,.05);--sh2:0 10px 28px rgba(0,27,55,.09);
+  --ease:cubic-bezier(.2,.8,.2,1);--app:56px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#101014;--card:#1B1B21;--ink:#F3F3F5;--ink2:#E2E2E6;--sub:#B5B5BE;--sub2:#9C9CA6;--mute:#80808A;--mute2:#5E5E68;
+  --line:#2B2B33;--line2:#24242B;--fill:#2A2A32;--fill2:#212128;--tile:#26262D;
+  --accent:#A3B884;--accent2:#8FA470;--accentbg:#232B1B;--accentink:#C0D4A5;
+  --amber:#E0A64B;--amberbg:#2C2314;--green:#3ECf92;--greenbg:#0F2A1F;
+  --gray:#9C9CA6;--graybg:#26262D;
+  --sh:none;--sh2:0 10px 30px rgba(0,0,0,.55);
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+ font:500 16px/1.5 "Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic",sans-serif;
+ letter-spacing:-.01em;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;letter-spacing:inherit;cursor:pointer}
+a{color:var(--accent2);text-decoration:none}
+img{display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* ---------- app bar ---------- */
+.appbar{position:sticky;top:0;z-index:40;background:rgba(242,244,246,.86);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid transparent}
+@media (prefers-color-scheme:dark){.appbar{background:rgba(16,16,20,.84)}}
+.appbar .wrap{height:var(--app);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mark{display:flex;align-items:baseline;gap:10px;min-width:0}
+.mark b{font-size:15px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+.mark span{font-size:12.5px;color:var(--mute);letter-spacing:-.005em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:640px){.mark span{display:none}}
+.lang{display:flex;align-items:center;gap:2px;background:var(--card);border-radius:999px;padding:3px;box-shadow:var(--sh);flex-shrink:0}
+.lang button{border:none;background:none;height:30px;padding:0 11px;border-radius:999px;font-size:12.5px;font-weight:700;color:var(--mute)}
+.lang button.on{background:var(--ink);color:var(--card)}
+
+/* ---------- hero ---------- */
+.hero{padding:40px 0 20px}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.eyebrow::before{content:"";width:22px;height:1px;background:var(--mute2)}
+.hero h1{margin:16px 0 0;font-size:32px;line-height:1.24;font-weight:750;letter-spacing:-.038em;max-width:24ch;text-wrap:balance}
+.hero p{margin:14px 0 0;max-width:56ch;color:var(--sub2);font-size:15.5px;line-height:1.62}
+@media(min-width:900px){
+  .hero{padding:64px 0 8px;display:grid;grid-template-columns:1fr 236px;gap:56px;align-items:end}
+  .hero h1{font-size:44px;line-height:1.16}
+  .hero p{font-size:16.5px}
+}
+.meta-card{align-self:end;border-top:1px solid var(--line);margin-top:32px;padding-top:14px}
+.meta-card dl{margin:0;font-size:12.5px}
+.meta-card dt{color:var(--mute);letter-spacing:.02em;margin-top:11px}
+.meta-card dt:first-child{margin-top:0}
+.meta-card dd{margin:2px 0 0;color:var(--ink2);font-weight:600;line-height:1.45}
+@media(min-width:900px){.meta-card{margin-top:0}}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:28px 0 0}
+@media(min-width:760px){.stats{grid-template-columns:repeat(4,1fr);gap:12px}}
+.stat{background:var(--card);border-radius:18px;padding:16px 18px;box-shadow:var(--sh)}
+.stat b{display:block;font-size:27px;font-weight:780;letter-spacing:-.035em;font-variant-numeric:tabular-nums;line-height:1.1}
+.stat i{display:block;margin-top:7px;font-style:normal;font-size:12.5px;line-height:1.42;color:var(--sub2)}
+.stat.hero-stat{background:var(--ink);color:var(--card)}
+.stat.hero-stat i{color:var(--mute2)}
+@media (prefers-color-scheme:dark){.stat.hero-stat{background:#2A2A32;color:#F3F3F5}}
+
+/* ---------- note ---------- */
+.note{display:flex;gap:12px;margin:20px 0 0;padding:16px 18px;background:var(--card);border-radius:18px;box-shadow:var(--sh);border-left:3px solid var(--accent)}
+.note .ic{flex-shrink:0;width:18px;height:18px;margin-top:2px;color:var(--accent)}
+.note .ic svg{width:18px;height:18px}
+.note p{margin:0;font-size:13.5px;line-height:1.6;color:var(--sub)}
+.note p b{color:var(--ink);font-weight:700}
+.note p + p{margin-top:6px}
+
+/* ---------- controls ---------- */
+.controls{position:sticky;top:var(--app);z-index:35;background:rgba(242,244,246,.9);-webkit-backdrop-filter:saturate(180%) blur(18px);backdrop-filter:saturate(180%) blur(18px);padding:14px 0 10px;margin-top:34px;border-bottom:1px solid var(--line2)}
+@media (prefers-color-scheme:dark){.controls{background:rgba(16,16,20,.88)}}
+.controls .wrap{display:flex;flex-direction:column;gap:10px}
+.search{position:relative;display:flex;align-items:center;gap:2px;height:44px;background:var(--card);border-radius:14px;padding:0 6px 0 14px;box-shadow:var(--sh);max-width:560px}
+.search svg{width:19px;height:19px;color:var(--mute);flex-shrink:0}
+.search input{flex:1;min-width:0;height:100%;border:0;outline:0;background:none;color:var(--ink);font:inherit;font-size:15px;padding:0 10px;-webkit-appearance:none;appearance:none}
+.search input::placeholder{color:var(--mute2)}
+.search input::-webkit-search-cancel-button{display:none}
+.search .clr{width:30px;height:30px;border:0;border-radius:50%;background:var(--fill);display:grid;place-items:center;color:var(--sub2)}
+.search .clr svg{width:14px;height:14px}
+.search .clr[hidden]{display:none}
+.tabs{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding:1px 0 2px;margin:0 -20px;padding-left:20px;padding-right:20px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex-shrink:0;border:0;height:34px;padding:0 14px;border-radius:999px;background:var(--card);color:var(--sub);font-size:13.5px;font-weight:650;box-shadow:var(--sh);white-space:nowrap;transition:background .18s,color .18s}
+.tabs button .n{margin-left:6px;font-variant-numeric:tabular-nums;opacity:.55;font-weight:600}
+.tabs button.on{background:var(--ink);color:var(--card);box-shadow:none}
+
+/* ---------- sections ---------- */
+main{padding:8px 0 40px}
+.sec{padding-top:38px}
+.sec-h{display:flex;align-items:flex-start;gap:14px;margin-bottom:16px}
+.sec-i{font-size:11.5px;font-weight:700;color:var(--mute2);padding-top:5px;font-variant-numeric:tabular-nums;letter-spacing:.04em}
+.sec-t{flex:1;min-width:0}
+.sec-t h2{margin:0;font-size:20px;font-weight:750;letter-spacing:-.03em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.sec-t h2 .cnt{font-size:13px;font-weight:700;color:var(--accentink);background:var(--accentbg);border-radius:999px;padding:2px 9px;font-variant-numeric:tabular-nums}
+.sec-t p{margin:6px 0 0;font-size:13.5px;color:var(--sub2);line-height:1.55;max-width:64ch}
+.sub-h{margin:22px 0 10px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);display:flex;align-items:center;gap:8px}
+.sub-h .cnt{color:var(--mute2);letter-spacing:0;text-transform:none;font-weight:600}
+
+/* ---------- grid + cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(236px,1fr));gap:10px}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr;gap:8px}}
+.card{position:relative;display:flex;flex-direction:column;background:var(--card);border-radius:16px;padding:14px 14px 15px;box-shadow:var(--sh);transition:box-shadow .2s var(--ease),transform .2s var(--ease);min-width:0}
+.card:hover{box-shadow:var(--sh2);transform:translateY(-2px)}
+.card .top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;min-height:18px}
+.pill{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.02em;padding:3px 7px;border-radius:6px;white-space:nowrap}
+.p1{background:var(--accent);color:#fff}
+@media (prefers-color-scheme:dark){.p1{background:var(--accent2);color:#101014}}
+.p2{background:var(--accentbg);color:var(--accentink)}
+.p3{background:var(--greenbg);color:var(--green)}
+.p4{background:var(--graybg);color:var(--gray)}
+.pt9{background:var(--amberbg);color:var(--amber)}
+.pt0{background:var(--graybg);color:var(--gray)}
+.card .m{font-size:11px;color:var(--mute2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.logo{height:54px;display:flex;align-items:center;margin-bottom:2px}
+.logo img{max-height:44px;max-width:80%;width:auto;object-fit:contain}
+.logo img.inv{filter:invert(1)}
+.wm{font-size:17px;font-weight:800;letter-spacing:-.035em;line-height:1.22;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:2px}
+.card .nm{font-size:10.5px;font-weight:650;color:var(--mute);letter-spacing:.07em;text-transform:uppercase;line-height:1.35;margin-bottom:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .av{margin-top:10px;font-size:12px;line-height:1.5;color:var(--sub2)}
+.card.nologo .av{margin-top:12px}
+@media (prefers-color-scheme:dark){
+  .logo img:not(.inv){background:#fff;padding:5px 8px;border-radius:8px;max-height:38px}
+  .logo img.inv{filter:none}
+}
+
+/* ---------- search results ---------- */
+.empty{padding:60px 0;text-align:center;color:var(--mute)}
+.empty b{display:block;color:var(--ink2);font-size:16px;font-weight:700;margin-bottom:6px}
+
+/* ---------- appendix ---------- */
+.apx{margin-top:48px;border-top:1px solid var(--line);padding-top:8px}
+details{border-radius:18px}
+details + details{margin-top:8px}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:16px 18px;background:var(--card);border-radius:18px;box-shadow:var(--sh)}
+summary::-webkit-details-marker{display:none}
+summary .st{flex:1;min-width:0}
+summary .st b{display:block;font-size:15px;font-weight:700;letter-spacing:-.02em}
+summary .st span{display:block;margin-top:3px;font-size:12.5px;color:var(--mute)}
+summary .chev{width:18px;height:18px;color:var(--mute);transition:transform .2s var(--ease);flex-shrink:0}
+details[open] summary .chev{transform:rotate(180deg)}
+details[open] summary{border-radius:18px 18px 0 0;box-shadow:none;background:var(--fill2)}
+.tagint{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);background:var(--amberbg);padding:3px 7px;border-radius:6px;white-space:nowrap}
+.body{padding:4px 18px 18px;background:var(--fill2);border-radius:0 0 18px 18px}
+.body .note-in{margin:0 0 14px;font-size:12.5px;color:var(--sub2);line-height:1.55}
+.body .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.body .card{box-shadow:none;border:1px solid var(--line);background:var(--card)}
+.body .card:hover{transform:none}
+
+/* ---------- footer ---------- */
+footer{margin-top:52px;border-top:1px solid var(--line);padding:26px 0 44px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:baseline;justify-content:space-between}
+footer p{margin:0;font-size:12.5px;color:var(--mute);line-height:1.6;max-width:70ch}
+footer .ft{font-size:12.5px;color:var(--sub2);font-weight:600;display:flex;flex-wrap:wrap;gap:6px 14px}
+footer .ft span{white-space:nowrap}
+.disc{margin-top:14px;font-size:11.5px;color:var(--mute2);line-height:1.6;max-width:86ch}
+
+@media print{
+  .appbar,.controls,.lang{display:none!important}
+  body{background:#fff}
+  .card{box-shadow:none;border:1px solid #ddd;break-inside:avoid}
+  details{display:block}
+  details .body{display:block!important}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---------- category edition ---------- */
+.pill.badge{white-space:normal;line-height:1.25;text-align:left;letter-spacing:0}
+.card .top{align-items:flex-start}
+</style>
+</head>
+<body>
+<header class="appbar"><div class="wrap">
+  <div class="mark"><b>ASIABNC</b><span id="barTitle"></span></div>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-l="en" class="on">EN</button>
+    <button type="button" data-l="ko">한국어</button>
+  </div>
+</div></header>
+
+<div class="wrap"><section class="hero">
+  <div>
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1 id="headline"></h1>
+    <p id="sub"></p>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="meta-card"><dl id="meta"></dl></div>
+</section></div>
+
+<div class="wrap"><div class="note">
+  <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 11v5M12 7.7v.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+  <div id="noteBody"></div>
+</div></div>
+
+<div class="controls"><div class="wrap">
+  <div class="search">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4.2-4.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input type="search" id="q" autocomplete="off" spellcheck="false">
+    <button class="clr" id="clr" type="button" hidden aria-label="Clear"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+  </div>
+  <div class="tabs" id="tabs" role="tablist"></div>
+</div></div>
+
+<main class="wrap" id="main"></main>
+
+<footer><div class="wrap">
+  <div class="ft" id="footContact"></div>
+  <p id="footNote"></p>
+  <p class="disc" id="footDisc"></p>
+</div></footer>
+
+<script>
+const DATA_ALL = [
+{"id":"s-nature","t":1,"en":"S.NATURE","ko":"에스네이처","ae":"Currently exported to India on a non-exclusive basis — we will avoid overlap with existing distributors.","ak":"인도 비독점 수출 중 → 기존 거래선과 겹치지 않게 제안","m":"","cat":"skin"},
+{"id":"rdrd","t":1,"en":"rdrd","ko":"rdrd","ae":"No exclusivity in place.","ak":"독점 없음 (영업권역 엑셀)","m":"","cat":"skin"},
+{"id":"jmsolution","t":1,"en":"JMsolution","ko":"제이엠솔루션","ae":"No exclusive agreement recorded.","ak":"—","m":"","cat":"skin"},
+{"id":"mixsoon","t":1,"en":"mixsoon","ko":"믹순","ae":"Exclusive markets do not include India.","ak":"독점국에 인도 없음 (영업권역 엑셀)","m":"","cat":"skin"},
+{"id":"madeca-21","t":1,"en":"Madeca 21","ko":"마데카21","ae":"Exclusive markets do not include India.","ak":"독점국에 인도 없음 (영업권역 엑셀)","m":"","cat":"derma"},
+{"id":"fusiderm","t":1,"en":"FUSIDERM","ko":"후시덤","ae":"Exclusive in Vietnam only.","ak":"베트남만 독점","m":"","cat":"derma"},
+{"id":"dermablock","t":1,"en":"Dermablock","ko":"더마블록","ae":"Currently sold in India on a non-exclusive basis.","ak":"인도 비독점 운영 중","m":"","cat":"derma"},
+{"id":"im-from","t":1,"en":"I'm From","ko":"아임프롬","ae":"No restricted markets include India.","ak":"불가국에 인도 없음 (영업권역 엑셀)","m":"","cat":"skin"},
+{"id":"nacific","t":1,"en":"NACIFIC","ko":"NACIFIC","ae":"No exclusive agreement recorded.","ak":"—","m":"","cat":"skin"},
+{"id":"merrymonde","t":1,"en":"Merrymonde","ko":"메리몽드","ae":"Exclusive only at Sephora Philippines.","ak":"필리핀 세포라만 독점","m":"","cat":"makeup"},
+{"id":"merzy","t":1,"en":"MERZY","ko":"머지","ae":"Exclusive in Vietnam only.","ak":"베트남만 독점","m":"","cat":"makeup"},
+{"id":"killit","t":1,"en":"killit","ko":"킬잇","ae":"No exclusive agreement recorded.","ak":"—","m":"","cat":"makeup"},
+{"id":"muzigae-mansion","t":1,"en":"Muzigae Mansion","ko":"무지개맨션","ae":"Exclusive markets do not include India.","ak":"독점국에 인도 없음 (영업권역 엑셀)","m":"","cat":"makeup"},
+{"id":"odid","t":1,"en":"odiD","ko":"오디드","ae":"Own brand — exclusivity limited to Hong Kong, Türkiye and the Nordics.","ak":"자사 브랜드 · 독점은 홍콩·터키·북유럽뿐","m":"","cat":"hair"},
+{"id":"jmella","t":1,"en":"jmella","ko":"제이멜라","ae":"No exclusive agreement recorded.","ak":"—","m":"","cat":"hair"},
+{"id":"banila-co","t":2,"en":"BANILA CO","ko":"바닐라코","ae":"India is among the additional markets ASIABNC may cover.","ak":"ASIABNC 추가 영업 가능 국가에 인도 포함","m":"10/1","cat":"skin"},
+{"id":"wbl-jewel-patch","t":2,"en":"WBL Jewel Patch","ko":"WBL 주얼패치","ae":"Non-exclusive in India; only Japan is exclusive.","ak":"인도 비독점 (일본만 독점)","m":"8/5","cat":"skin"},
+{"id":"neaf-neaf","t":2,"en":"NEAF NEAF","ko":"니프니프","ae":"Small Indian buyers possible; non-exclusive policy.","ak":"인도 소규모 바이어 가능, 비독점 정책","m":"9/21","cat":"skin"},
+{"id":"grafen","t":2,"en":"GRAFEN","ko":"그라펜","ae":"India named as a target market; open in every country except the Philippines.","ak":"인도를 희망 권역으로 지목, 필리핀 외 전 국가 오픈","m":"3/11","cat":"hair"},
+{"id":"julyme","t":2,"en":"JULYME","ko":"줄라이미","ae":"India named as a target market.","ak":"인도를 희망 권역으로 지목","m":"3/11","cat":"hair"},
+{"id":"standard-seoul","t":2,"en":"Standard Seoul","ko":"스탠다드서울","ae":"India named as a target market.","ak":"인도를 희망 권역으로 지목","m":"3/11","cat":"skin"},
+{"id":"nuse","t":3,"en":"NUSE","ko":"누즈","ae":"No exclusivity — open worldwide.","ak":"독점 없음","m":"","cat":"makeup"},
+{"id":"dongwha-pharm","t":3,"en":"Dongwha Pharm","ko":"동화약품","ae":"No exclusivity — open worldwide.","ak":"독점 없음","m":"","cat":"derma"},
+{"id":"laka","t":3,"en":"LAKA","ko":"라카","ae":"No exclusivity — open worldwide.","ak":"독점 없음","m":"","cat":"makeup"},
+{"id":"barelli","t":3,"en":"Barelli","ko":"바렐리","ae":"No exclusivity — open worldwide.","ak":"독점 없음","m":"","cat":"skin"},
+{"id":"centellian24","t":3,"en":"Centellian24","ko":"센텔리안24","ae":"No exclusivity — open worldwide.","ak":"독점 없음","m":"","cat":"derma"},
+{"id":"isoi","t":3,"en":"ISOI","ko":"아이소이","ae":"No exclusivity — open worldwide.","ak":"독점 없음","m":"","cat":"skin"},
+{"id":"vt-cosmetics","t":3,"en":"VT Cosmetics","ko":"VT코스메틱","ae":"No exclusivity — open worldwide.","ak":"독점 없음","m":"","cat":"skin"},
+{"id":"entropy","t":3,"en":"Entropy","ko":"엔트로피","ae":"No exclusivity — open worldwide.","ak":"독점 없음","m":"","cat":"makeup"},
+{"id":"meiyoung","t":3,"en":"Meiyoung","ko":"메이영","ae":"No exclusive markets recorded.","ak":"독점국가 없음","m":"","cat":"skin"},
+{"id":"xhill","t":3,"en":"Xhill","ko":"엑스힐","ae":"No exclusive markets recorded.","ak":"독점국가 없음","m":"","cat":"skin"},
+{"id":"yeppeuda","t":3,"en":"Yeppeuda","ko":"예쁘다","ae":"No exclusive markets recorded.","ak":"독점국가 없음","m":"","cat":"skin"},
+{"id":"cellmula","t":3,"en":"Cellmula","ko":"셀뮬라","ae":"No exclusivity outside Taiwan.","ak":"대만 외 독점 없음","m":"","cat":"derma"},
+{"id":"hevy","t":41,"en":"HEVY","ko":"헤비","ae":"No exclusivity — only a Japan agency for Qoo10 and Rakuten.","ak":"독점 없음 (일본 큐텐·라쿠텐 대행사만)","m":"3/25","cat":"makeup"},
+{"id":"ellensilla","t":41,"en":"Ellensilla","ko":"엘렌실라","ae":"No exclusivity.","ak":"독점 없음","m":"4/9","cat":"skin"},
+{"id":"biodance","t":41,"en":"BIODANCE","ko":"바이오던스","ae":"No exclusivity policy — Sephora Chile, Argentina and Mexico run directly.","ak":"독점 정책 없음 (칠레·아르헨·멕시코 세포라 직접 운영)","m":"6/15","cat":"skin"},
+{"id":"trinisel","t":41,"en":"Trinisel","ko":"트리니셀","ae":"No exclusivity.","ak":"독점 없음","m":"7/27","cat":"derma"},
+{"id":"dualsonic","t":41,"en":"DualSonic","ko":"듀얼소닉","ae":"No exclusive contract — China on hold.","ak":"독점 계약 없음 (중국 보류)","m":"9/21","cat":"device"},
+{"id":"d-a-effect","t":41,"en":"D.A Effect","ko":"디에이 이펙트","ae":"No exclusive contract in any country.","ak":"독점 계약 국가 없음","m":"10/1","cat":"derma"},
+{"id":"root-hair","t":41,"en":"Root Hair","ko":"루트헤어","ae":"No exclusivity policy.","ak":"독점 정책 없음","m":"6/23","cat":"hair"},
+{"id":"ppeba","t":41,"en":"Ppeba","ko":"빼바","ae":"No exclusivity policy — Vietnam master distributor under discussion.","ak":"독점 정책 없음 (빼바 베트남 총판 논의 중)","m":"6/23","cat":"skin"},
+{"id":"wono","t":41,"en":"WONO","ko":"원오오","ae":"No exclusivity recorded; Japan first.","ak":"독점 기록 없음, 일본 우선","m":"5/11","cat":"skin"},
+{"id":"bankor","t":41,"en":"Bankor","ko":"반코르","ae":"No export restrictions.","ak":"수출 제약 없음","m":"3/17","cat":"skin"},
+{"id":"dr-adol","t":41,"en":"Dr. Adol","ko":"닥터아돌","ae":"No export restrictions.","ak":"수출 제약 없음","m":"3/17","cat":"derma"},
+{"id":"urban","t":41,"en":"Urban","ko":"어반","ae":"No exclusivity.","ak":"독점 없음","m":"2/4","cat":"skin"},
+{"id":"eom","t":41,"en":"EOM","ko":"이옴","ae":"No exclusivity recorded.","ak":"독점 기록 없음","m":"7/30","cat":"skin"},
+{"id":"charde","t":41,"en":"Charde","ko":"샤르드","ae":"No exclusivity recorded — Japan handled by Style&Co.","ak":"독점 기록 없음 (샤르드 일본은 스타일앤코)","m":"7/30","cat":"makeup"},
+{"id":"ringtab","t":41,"en":"Ringtab","ko":"링탭","ae":"No exclusivity recorded.","ak":"독점 기록 없음","m":"7/30","cat":"skin"},
+{"id":"triconix","t":41,"en":"Triconix","ko":"트리코닉스","ae":"No exclusivity recorded.","ak":"독점 기록 없음","m":"7/30","cat":"hair"},
+{"id":"anoetic","t":41,"en":"Anoetic","ko":"아노에틱","ae":"No exclusivity recorded.","ak":"독점 기록 없음","m":"8/5","cat":"skin"},
+{"id":"olio","t":41,"en":"OLIO","ko":"올리오","ae":"No exclusivity — Pure Seoul in the UK, Beautyrium in Thailand for some lines.","ak":"독점 없음 (영국 퓨어서울, 태국 뷰티리움 일부)","m":"4/9","cat":"makeup"},
+{"id":"atelier","t":41,"en":"Atelier","ko":"에뜰리에","ae":"No exclusivity — Pure Seoul in the UK, Beautyrium in Thailand for some lines.","ak":"독점 없음 (영국 퓨어서울, 태국 뷰티리움 일부)","m":"4/9","cat":"skin"},
+{"id":"vdivov","t":41,"en":"VDIVOV","ko":"비디비치","ae":"No master distributor; only Thailand, Vietnam and Taiwan are excluded.","ak":"총판 없음, 태국·베트남·대만만 제외","m":"3/3","cat":"makeup"},
+{"id":"beausome","t":41,"en":"Beausome","ko":"비어썸","ae":"No master distributor countries — import licence not yet obtained.","ak":"총판국 없음 (인허가 미취득)","m":"9/30","cat":"skin"},
+{"id":"sister-ann","t":42,"en":"Sister Ann","ko":"씨스터앤","ae":"Exclusive in Taiwan and Japan.","ak":"대만, 일본","m":"1/13","cat":"makeup"},
+{"id":"coralhaze","t":42,"en":"Coralhaze","ko":"코랄헤이즈","ae":"Exclusive in Japan, Indonesia and Vietnam (Vietnam ending).","ak":"일본, 인도네시아, 베트남(해지 예정)","m":"1/14","cat":"makeup"},
+{"id":"im-unau","t":42,"en":"I'm Unau","ko":"아임우나우","ae":"Exclusive in Japan and Indonesia.","ak":"일본, 인도네시아","m":"1/21","cat":"skin"},
+{"id":"tiam","t":42,"en":"TIA'M","ko":"티암","ae":"Exclusive in Vietnam and Japan.","ak":"베트남, 일본","m":"2/4","cat":"skin"},
+{"id":"essenherb","t":42,"en":"ESSENHERB","ko":"에센허브","ae":"Exclusive in Cambodia, four CIS countries and Poland (Hebe).","ak":"캄보디아, CIS 4개국, 폴란드(Hebe)","m":"4/7","cat":"skin"},
+{"id":"meditherapy","t":42,"en":"MEDITHERAPY","ko":"메디테라피","ae":"Exclusive in Japan and Türkiye (offline).","ak":"일본·튀르키예 오프라인","m":"2/12","cat":"derma"},
+{"id":"narka","t":42,"en":"Narka","ko":"나르카","ae":"Exclusive in Japan, China, the US, the Middle East, UK, France, Germany, Italy, Portugal and Spain.","ak":"일본, 중국, 미국, 중동, 영·프·독·이·포·스페인","m":"2/19","cat":"makeup"},
+{"id":"swanicoco","t":42,"en":"SWANICOCO","ko":"스와니코코","ae":"Exclusive in China.","ak":"중국","m":"3/4","cat":"skin"},
+{"id":"ynm","t":42,"en":"YNM","ko":"YNM","ae":"Exclusive in Vietnam, Indonesia and Taiwan.","ak":"베트남, 인도네시아, 대만","m":"3/5","cat":"makeup"},
+{"id":"refilled","t":42,"en":"Refilled","ko":"리필드","ae":"Exclusive in Hong Kong and China.","ak":"홍콩, 중국","m":"9/4","cat":"hair"},
+{"id":"athe","t":42,"en":"Athe","ko":"아떼","ae":"Exclusive in Japan, Vietnam, the UK, Taiwan, six Middle East markets, China online and Amazon US.","ak":"일본, 베트남, 영국, 대만, 중동 6개국, 중국 온라인, 아마존 US","m":"3/12","cat":"skin"},
+{"id":"silcus","t":42,"en":"SILCUS","ko":"SILCUS","ae":"Exclusive in Japan.","ak":"일본","m":"3/19","cat":"skin"},
+{"id":"lonely","t":42,"en":"LONELY","ko":"LONELY","ae":"Exclusive in Japan.","ak":"일본","m":"3/19","cat":"skin"},
+{"id":"dr-elsia","t":42,"en":"Dr. Elsia","ko":"닥터엘시아","ae":"Exclusive in Hong Kong, Vietnam and the Middle East.","ak":"홍콩, 베트남, 중동","m":"4/2","cat":"derma"},
+{"id":"cocohilly","t":42,"en":"Cocohilly","ko":"코코힐리","ae":"Exclusive in Bulgaria, Indonesia and Japan.","ak":"불가리아, 인도네시아, 일본","m":"4/8","cat":"skin"},
+{"id":"so-natural","t":42,"en":"SO NATURAL","ko":"쏘내추럴","ae":"Mass master distributors in Vietnam, Thailand and China.","ak":"베트남, 태국, 중국 총판","m":"4/8","cat":"makeup"},
+{"id":"haruharu-wonder","t":42,"en":"Haruharu Wonder","ko":"하루하루원더","ae":"Exclusive: US offline, Thailand, Indonesia, China, Hong Kong and some European channels.","ak":"미국 오프라인, 태국, 인도네시아, 중국, 홍콩, 유럽 일부 채널","m":"4/14","cat":"skin"},
+{"id":"iunik","t":42,"en":"iUNIK","ko":"아이유닉","ae":"Exclusive in Myanmar, Cambodia, Indonesia and Amazon US.","ak":"미얀마, 캄보디아, 인도네시아, 아마존 US","m":"4/14","cat":"skin"},
+{"id":"self-beauty","t":42,"en":"Self Beauty","ko":"셀프뷰티","ae":"Exclusive in Japan, Bangladesh, Vietnam, Norway and the US.","ak":"일본, 방글라데시, 베트남, 노르웨이, 미국","m":"4/16","cat":"skin"},
+{"id":"vegan-eyes","t":42,"en":"Vegan Eyes","ko":"비건아이즈","ae":"Exclusive in Japan, Bangladesh, Vietnam, Norway and the US.","ak":"일본, 방글라데시, 베트남, 노르웨이, 미국","m":"4/16","cat":"makeup"},
+{"id":"mary-and-may","t":42,"en":"Mary & May","ko":"마리앤메이","ae":"Exclusive in 13 countries incl. Indonesia, Vietnam, Türkiye and Sri Lanka — India not included.","ak":"인도네시아·베트남·터키 등 13개국 (스리랑카 포함, 인도 없음)","m":"4/28","cat":"skin"},
+{"id":"holika-holika","t":42,"en":"Holika Holika","ko":"홀리카홀리카","ae":"Exclusive in Vietnam, Europe, China, Taiwan, CIS, Indonesia and Malaysia.","ak":"베트남, 유럽, 중국, 대만, CIS, 인도네시아, 말레이시아","m":"4/30","cat":"makeup"},
+{"id":"kleam-beauty","t":42,"en":"Kleam Beauty","ko":"끌리메뷰티","ae":"Exclusive in Taiwan, Hong Kong and South Africa.","ak":"대만, 홍콩, 남아공","m":"5/8","cat":"skin"},
+{"id":"moremo","t":42,"en":"MOREMO","ko":"모레모","ae":"Exclusive in the Middle East, US, Japan, Poland, Türkiye, Vietnam and Ukraine.","ak":"중동, 미국, 일본, 폴란드, 터키, 베트남, 우크라이나","m":"5/13","cat":"hair"},
+{"id":"sennok","t":42,"en":"Sennok","ko":"센녹","ae":"Exclusive in the Middle East, US, Japan, Poland, Türkiye, Vietnam and Ukraine.","ak":"중동, 미국, 일본, 폴란드, 터키, 베트남, 우크라이나","m":"5/13","cat":"skin"},
+{"id":"bbia","t":42,"en":"BBIA","ko":"삐아","ae":"Exclusive in Vietnam, Japan, Myanmar, Thailand, Indonesia, the Middle East, Russia and Cambodia.","ak":"베트남·일본·미얀마·태국·인도네시아·중동·러시아·캄보디아","m":"5/14","cat":"makeup"},
+{"id":"about-tone","t":42,"en":"ABOUT_TONE","ko":"어바웃톤","ae":"Exclusive in Hong Kong (Sasa).","ak":"홍콩 샤샤","m":"5/14","cat":"makeup"},
+{"id":"appe","t":42,"en":"Appe","ko":"에이쁘","ae":"Exclusive terms per brand in this group.","ak":"그룹 내 브랜드별 독점","m":"5/14","cat":"makeup"},
+{"id":"edit-b","t":42,"en":"Edit B","ko":"에딧비","ae":"Exclusive terms per brand in this group.","ak":"그룹 내 브랜드별 독점","m":"5/14","cat":"skin"},
+{"id":"eglips","t":42,"en":"EGLIPS","ko":"이글립스","ae":"No exclusivity recorded.","ak":"독점 기록 없음","m":"5/14","cat":"makeup"},
+{"id":"2an","t":42,"en":"2aN","ko":"2aN","ae":"Exclusive in Japan, Taiwan, China online, Singapore, Malaysia and Australia.","ak":"일본, 대만, 중국 온라인, 싱가포르, 말레이시아, 호주","m":"5/14","cat":"makeup"},
+{"id":"huxley","t":42,"en":"HUXLEY","ko":"헉슬리","ae":"Exclusive in the US, China, Vietnam, Japan and the Nordics.","ak":"미국·중국·베트남·일본·북유럽","m":"5/15","cat":"skin"},
+{"id":"feev","t":42,"en":"FEEV","ko":"피브","ae":"Exclusive in Vietnam, China and the UK.","ak":"베트남·중국·영국","m":"5/15","cat":"skin"},
+{"id":"sungboon-editor","t":42,"en":"SUNGBOON EDITOR","ko":"성분에디터","ae":"Exclusive across the Middle East (CIS under discussion).","ak":"중동 전역 (CIS 논의 중)","m":"5/20","cat":"skin"},
+{"id":"milk-touch","t":42,"en":"Milk Touch","ko":"밀크터치","ae":"Exclusive across the Middle East (CIS under discussion).","ak":"중동 전역 (CIS 논의 중)","m":"5/20","cat":"makeup"},
+{"id":"mamicare","t":42,"en":"Mamicare","ko":"마미케어","ae":"Exclusive across the Middle East (CIS under discussion).","ak":"중동 전역 (CIS 논의 중)","m":"5/20","cat":"skin"},
+{"id":"diponde","t":42,"en":"Diponde","ko":"디폰데","ae":"Exclusive in the US and Vietnam.","ak":"미국, 베트남","m":"5/21","cat":"skin"},
+{"id":"took","t":42,"en":"Took","ko":"투크","ae":"Exclusive in Japan and China.","ak":"일본, 중국","m":"5/26","cat":"makeup"},
+{"id":"abib","t":42,"en":"ABIB","ko":"아비브","ae":"Little exclusivity — Türkiye and Canada in progress.","ak":"독점 적음 (아비브 터키·캐나다 진행 중)","m":"5/29","cat":"skin"},
+{"id":"naming","t":42,"en":"NAMING","ko":"네이밍","ae":"Little exclusivity — Türkiye and Canada in progress.","ak":"독점 적음 (아비브 터키·캐나다 진행 중)","m":"5/29","cat":"makeup"},
+{"id":"maxclinic","t":42,"en":"MAXCLINIC","ko":"맥스클리닉","ae":"Exclusive in parts of Japan, Türkiye, Russia, Greece, Hungary and Spain.","ak":"일본 일부, 터키, 러시아, 그리스, 헝가리, 스페인","m":"6/10","cat":"skin"},
+{"id":"vibelab","t":42,"en":"VIBELAB","ko":"바이브랩 (순녹)","ae":"Exclusive in Saudi Arabia and the Middle East (China master rights released).","ak":"사우디, 중동 (중국 총판 해지)","m":"7/16","cat":"hair"},
+{"id":"gravity","t":42,"en":"Gravity","ko":"그래비티","ae":"Exclusive in Taiwan, Japan, Indonesia, France and Italy.","ak":"대만, 일본, 인도네시아, 프랑스, 이탈리아","m":"6/12","cat":"hair"},
+{"id":"cell-fusion-c","t":42,"en":"Cell Fusion C","ko":"셀퓨전씨","ae":"Exclusive in Vietnam, Indonesia, China, the Philippines, Myanmar, Russia, Poland, Lithuania and the UK.","ak":"베트남, 인도네시아, 중국, 필리핀, 미얀마, 러시아, 폴란드, 리투아니아, 영국","m":"10/19","cat":"derma"},
+{"id":"ecobi","t":42,"en":"Ecobi","ko":"에코비","ae":"Exclusive in Italy and Kuwait.","ak":"이탈리아, 쿠웨이트","m":"6/18","cat":"skin"},
+{"id":"dermafirm","t":42,"en":"DERMAFIRM","ko":"더마펌","ae":"Exclusive at Watsons Hong Kong and in Vietnam.","ak":"홍콩 Watsons, 베트남","m":"6/18","cat":"derma"},
+{"id":"house-of-hur","t":42,"en":"House of Hur","ko":"하우스오브허","ae":"Exclusive in Japan, Singapore, Indonesia, Mongolia, the Nordics and Türkiye.","ak":"일본, 싱가포르, 인도네시아, 몽골, 북유럽, 터키","m":"6/18","cat":"makeup"},
+{"id":"dermafix","t":42,"en":"Dermafix","ko":"더마픽스","ae":"Exclusive in the US, China, Taiwan, Thailand, Mongolia and Canada (Costco).","ak":"미국, 중국, 대만, 태국, 몽골, 캐나다(코스트코)","m":"8/13","cat":"derma"},
+{"id":"dr-deep","t":42,"en":"Dr. Deep","ko":"닥터딥","ae":"Exclusive in China.","ak":"중국","m":"7/7","cat":"derma"},
+{"id":"bareul","t":42,"en":"Bareul","ko":"바를","ae":"Greater China under negotiation.","ak":"중화권 협의 중","m":"7/10","cat":"skin"},
+{"id":"tiela","t":42,"en":"Tiela","ko":"티엘라","ae":"Exclusive in Vietnam, Japan, CIS and Indonesia.","ak":"베트남, 일본, CIS, 인도네시아","m":"7/13","cat":"skin"},
+{"id":"lizk","t":42,"en":"Lizk","ko":"리즈케이","ae":"Exclusive in Uzbekistan and Taiwan.","ak":"우즈베키스탄, 대만","m":"7/23","cat":"skin"},
+{"id":"first-c","t":42,"en":"First C","ko":"퍼스트씨","ae":"Exclusive in Uzbekistan and Taiwan.","ak":"우즈베키스탄, 대만","m":"7/23","cat":"skin"},
+{"id":"ipeptox","t":42,"en":"Ipeptox","ko":"아이펩톡스","ae":"Exclusive in Uzbekistan and Taiwan.","ak":"우즈베키스탄, 대만","m":"7/23","cat":"skin"},
+{"id":"judymel","t":42,"en":"Judymel","ko":"쥬디메르","ae":"Exclusive in the US, China, Vietnam and Russia.","ak":"미국·중국·베트남·러시아","m":"7/24","cat":"skin"},
+{"id":"melloskin","t":42,"en":"Melloskin","ko":"멜로스킨","ae":"No exclusivity.","ak":"없음","m":"7/24","cat":"skin"},
+{"id":"revion","t":42,"en":"Revion","ko":"레비온","ae":"Exclusive in Japan.","ak":"일본","m":"8/6","cat":"derma"},
+{"id":"frankly","t":42,"en":"Frankly","ko":"프랭클리","ae":"Exclusive in the Philippines, Myanmar, Mauritius, Türkiye, Azerbaijan, Cyprus, Mongolia and Romania.","ak":"필리핀, 미얀마, 모리셔스, 터키, 아제르바이잔, 사이프러스, 몽골, 루마니아","m":"8/18","cat":"skin"},
+{"id":"unove","t":42,"en":"UNOVE","ko":"어노브","ae":"Vietnam under discussion (trademark issues in Türkiye and Bangladesh).","ak":"베트남 협의 중 (터키·방글라데시 상표 이슈)","m":"8/18","cat":"hair"},
+{"id":"dr-forhair","t":42,"en":"Dr.FORHAIR","ko":"닥터포헤어","ae":"Vietnam under discussion (trademark issues in Türkiye and Bangladesh).","ak":"베트남 협의 중 (터키·방글라데시 상표 이슈)","m":"8/18","cat":"hair"},
+{"id":"soduwi","t":42,"en":"Soduwi","ko":"쏘두위","ae":"Exclusive in Vietnam.","ak":"베트남","m":"8/19","cat":"skin"},
+{"id":"heveblue","t":42,"en":"HEVEBLUE","ko":"헤브블루","ae":"Exclusive in the UK, Taiwan, China and Indonesia.","ak":"영국, 대만, 중국, 인도네시아","m":"8/24","cat":"skin"},
+{"id":"jumiso","t":42,"en":"Jumiso","ko":"주미소","ae":"Exclusive in 16 countries incl. Japan, Vietnam, Malaysia and Sri Lanka — India not included.","ak":"일본·베트남·말레이시아·스리랑카 등 16개국 (인도 없음)","m":"8/27","cat":"skin"},
+{"id":"tage","t":42,"en":"Tage","ko":"Tage (팀모먼츠)","ae":"Exclusive in China, Taiwan, Indonesia, Mexico, Israel and Japan.","ak":"중국, 대만, 인도네시아, 멕시코, 이스라엘, 일본","m":"8/27","cat":"skin"},
+{"id":"medipeel","t":42,"en":"MEDIPEEL","ko":"메디필","ae":"Exclusive in China, Japan, Thailand, Vietnam, CIS and Eastern Europe.","ak":"중국, 일본, 태국, 베트남, CIS, 동유럽","m":"9/1","cat":"derma"},
+{"id":"lidence","t":42,"en":"Lidence","ko":"리덴스","ae":"Exclusive in China, Japan, Taiwan and parts of Southeast Asia — India not included.","ak":"중국·일본·대만·동남아 일부 등 (인도 없음)","m":"9/3","cat":"derma"},
+{"id":"flymil","t":42,"en":"Flymil","ko":"플라이밀","ae":"Exclusive in China, Japan, Taiwan and parts of Southeast Asia — India not included.","ak":"중국·일본·대만·동남아 일부 등 (인도 없음)","m":"9/3","cat":"skin"},
+{"id":"lively","t":42,"en":"Lively","ko":"라이블링","ae":"Exclusive in China, Japan, Taiwan and parts of Southeast Asia — India not included.","ak":"중국·일본·대만·동남아 일부 등 (인도 없음)","m":"9/3","cat":"skin"},
+{"id":"onedays-you","t":42,"en":"Onedays You","ko":"원데이즈유","ae":"Exclusive in Poland, China, Japan, Spain, Moldova, Israel and Germany.","ak":"폴란드, 중국, 일본, 스페인, 몰도바, 이스라엘, 독일","m":"9/3","cat":"skin"},
+{"id":"epunol","t":42,"en":"EPUNOL","ko":"에퓨놀","ae":"Exclusive in Japan.","ak":"일본","m":"9/4","cat":"hair"},
+{"id":"lador","t":42,"en":"Lador","ko":"라도르","ae":"Exclusive in Hong Kong, Malaysia (under discussion) and some China SKUs.","ak":"홍콩, 말레이시아(논의 중), 중국 일부 SKU","m":"9/8","cat":"hair"},
+{"id":"growus","t":42,"en":"GROWUS","ko":"그로우어스","ae":"Exclusive in Greater China, Japan, parts of Southeast Asia, the UK and CIS — India not included.","ak":"중화권, 일본, 동남아 일부, 영국, CIS 등 (인도 없음)","m":"9/29","cat":"hair"},
+{"id":"pannel","t":42,"en":"Pannel","ko":"파넬","ae":"Exclusive in Greater China, Japan, parts of Southeast Asia, the UK and CIS — India not included.","ak":"중화권, 일본, 동남아 일부, 영국, CIS 등 (인도 없음)","m":"9/29","cat":"skin"},
+{"id":"whipped","t":42,"en":"Whipped","ko":"휩드","ae":"Exclusive in Japan and China.","ak":"일본, 중국","m":"9/29","cat":"skin"},
+{"id":"lemon-derma","t":42,"en":"Lemon Derma","ko":"레몬더마","ae":"Exclusive in Mongolia.","ak":"몽골","m":"9/30","cat":"derma"},
+{"id":"hwamisa","t":42,"en":"Hwamisa","ko":"화미사","ae":"Exclusive in much of Europe, Russia, Chile, Hong Kong and Türkiye.","ak":"유럽 다수, 러시아, 칠레, 홍콩, 튀르키예","m":"9/30","cat":"skin"},
+{"id":"dr-bio","t":42,"en":"Dr. BIO","ko":"닥터바이오","ae":"Exclusive in China, the GCC, Singapore and Romania.","ak":"중국, GCC, 싱가포르, 루마니아 등","m":"10/1","cat":"derma"},
+{"id":"tbless","t":42,"en":"Tbless","ko":"티블레스","ae":"Exclusive in China, the GCC, Singapore and Romania.","ak":"중국, GCC, 싱가포르, 루마니아 등","m":"10/1","cat":"skin"},
+{"id":"isntree","t":42,"en":"Isntree","ko":"이즈앤트리","ae":"Exclusive in Chile and Brazil.","ak":"칠레, 브라질","m":"10/2","cat":"skin"},
+{"id":"cosrx","t":42,"en":"COSRX","ko":"코스알엑스","ae":"Exclusive in Europe (Silicon2), Australia, Watsons Taiwan and the US.","ak":"유럽(실리콘투), 호주, 대만 왓슨스, 미국","m":"10/7","cat":"skin"},
+{"id":"23-years-old","t":43,"en":"23 years old","ko":"23 years old","ae":"Exclusive in Japan and Taiwan — India named as a market under review.","ak":"일본, 대만 (인도를 신규 검토 국가로 언급)","m":"6/10","cat":"skin"},
+{"id":"optipharm","t":43,"en":"Optipharm","ko":"옵티팜","ae":"Exclusive in Japan and Taiwan — India named as a market under review.","ak":"일본, 대만 (인도를 신규 검토 국가로 언급)","m":"6/10","cat":"derma"},
+{"id":"dr-puppy-love","t":43,"en":"Dr. Puppy Love","ko":"닥터퍼피럽","ae":"Exclusive in Taiwan — wants to sell in India.","ak":"대만 (인도 영업 희망)","m":"1/22","cat":"skin"},
+{"id":"wati-for-skin","t":43,"en":"WATI FOR SKIN","ko":"WATI FOR SKIN","ae":"Exclusive in Taiwan — wants to sell in India.","ak":"대만 (인도 영업 희망)","m":"1/22","cat":"skin"},
+{"id":"hins","t":43,"en":"Hins","ko":"힌스","ae":"No exclusivity recorded (buyers interested in the Middle East and Europe).","ak":"독점 기록 없음 (중동·유럽 관심 바이어)","m":"","cat":"makeup"},
+{"id":"ahc","t":43,"en":"AHC","ko":"AHC","ae":"No exclusivity recorded.","ak":"독점 기록 없음","m":"7/21","cat":"skin"},
+{"id":"atopalm","t":43,"en":"ATOPALM","ko":"아토팜","ae":"No exclusivity recorded.","ak":"독점 기록 없음","m":"","cat":"derma"},
+{"id":"real-barrier","t":43,"en":"Real Barrier","ko":"리얼베리어","ae":"No exclusivity recorded.","ak":"독점 기록 없음","m":"","cat":"derma"},
+{"id":"derma-b","t":43,"en":"Derma:B","ko":"더마비","ae":"No exclusivity recorded.","ak":"독점 기록 없음","m":"","cat":"derma"},
+{"id":"zeroid","t":43,"en":"ZEROID","ko":"제로이드","ae":"No exclusivity recorded.","ak":"독점 기록 없음","m":"","cat":"derma"},
+{"id":"mude","t":43,"en":"Mude","ko":"뮤드","ae":"Thailand exclusivity ended; Japan sold direct-to-consumer (meeting on hold).","ak":"태국 독점 종료, 일본 B2C 직접 (미팅 보류)","m":"1/23","cat":"makeup"},
+{"id":"labcos","t":43,"en":"Labcos","ko":"랩코스","ae":"Exclusive in the US (Middle East on hold over volume and conditions).","ak":"미국 (중동은 물량·정세로 보류)","m":"5/28","cat":"skin"}
+];
+const DATA = DATA_ALL;
+
+const CARDS = {"rdrd":{"f":"rdrd.png","inv":false},"mixsoon":{"f":"mixsoon.png","inv":false},"dermablock":{"f":"dermablock.png","inv":false},"im-from":{"f":"im-from.svg","inv":true},"merrymonde":{"f":"merrymonde.png","inv":false},"merzy":{"f":"merzy.png","inv":true},"odid":{"f":"odid.png","inv":false},"jmella":{"f":"jmella.png","inv":false},"neaf-neaf":{"f":"neaf-neaf.png","inv":false},"grafen":{"f":"grafen.svg","inv":false},"julyme":{"f":"julyme.png","inv":false},"laka":{"f":"laka.svg","inv":false},"centellian24":{"f":"centellian24.png","inv":false},"isoi":{"f":"isoi.png","inv":false},"biodance":{"f":"biodance.png","inv":false},"coralhaze":{"f":"coralhaze.png","inv":false},"tiam":{"f":"tiam.png","inv":false},"essenherb":{"f":"essenherb.png","inv":false},"narka":{"f":"narka.svg","inv":false},"swanicoco":{"f":"swanicoco.jpg","inv":false},"so-natural":{"f":"so-natural.svg","inv":false},"iunik":{"f":"iunik.png","inv":false},"moremo":{"f":"moremo.png","inv":false},"sennok":{"f":"sennok.svg","inv":false},"bbia":{"f":"bbia.jpg","inv":false},"2an":{"f":"2an.png","inv":false},"sungboon-editor":{"f":"sungboon-editor.png","inv":false},"abib":{"f":"abib.svg","inv":false},"maxclinic":{"f":"maxclinic.png","inv":false},"cell-fusion-c":{"f":"cell-fusion-c.jpg","inv":false},"house-of-hur":{"f":"house-of-hur.png","inv":false},"tiela":{"f":"tiela.png","inv":false},"dr-forhair":{"f":"dr-forhair.png","inv":false},"medipeel":{"f":"medipeel.png","inv":false},"isntree":{"f":"isntree.png","inv":false},"ahc":{"f":"ahc.svg","inv":false},"atopalm":{"f":"atopalm.svg","inv":false},"zeroid":{"f":"zeroid.png","inv":false}};
+
+const CATS = [
+  {k:'hair',   en:'Hair Care',      ko:'헤어케어'},
+  {k:'skin',   en:'Skincare',       ko:'스킨케어'},
+  {k:'makeup', en:'Makeup',         ko:'메이크업'},
+  {k:'derma',  en:'Derma',          ko:'더마'},
+  {k:'device', en:'Beauty Devices', ko:'뷰티 디바이스'}
+];
+
+const TXT = {
+  en:{
+    bar:'India Brand Portfolio 2026',
+    eyebrow:'Brand portfolio · December 2026',
+    h1:'K-beauty brands for the Indian market, by category.',
+    sub:'A working portfolio of Korean beauty brands ASIABNC can supply to India — hair care, skincare, makeup, derma and beauty devices. Fifteen of them are on the floor at Cosmoprof India 2026 in Mumbai.',
+    total:'brand names available for India',
+    cats:'product categories',
+    expo:'on the floor at Cosmoprof India 2026',
+    top:c=>c.toLowerCase()+' brands — the largest category',
+    meta:[['Prepared for','Indian buyers, distributors and retailers'],['Compiled','8 December 2026'],['By','ASIABNC Co., Ltd.'],['Currency of data','Brand meetings, 2025–2026']],
+    note:['<b>Import registration comes first.</b> Cosmetics imported into India need CDSCO registration. Registration is on record for only a small part of this portfolio — TAG among them, with around 30 products — so we confirm each brand\'s registration status with the brand house before we propose it.',
+          'Our working list groups several brand houses into one line; shown name by name, the portfolio comes to 146 brands. Product lines, MOQ, price lists and samples are available on request — nothing here is a quotation, and exclusive terms are confirmed brand by brand.'],
+    search:'Search a brand',
+    all:'All',
+    badge:'On the floor · Cosmoprof India 2026',
+    intro:{
+      hair:'Shampoo, treatment, hair oil and scalp-care lines — brands whose core range is hair.',
+      skin:'Toners, serums, creams, masks and sun care — the broadest group in this portfolio.',
+      makeup:'Colour cosmetics — lip, eye, cheek, cushion and base.',
+      derma:'Derma cosmetics and functional lines for sensitive, acne-prone and barrier-compromised skin, made for the pharmacy and clinic channel.',
+      device:'Home beauty devices — hardware rather than cosmetics.'
+    },
+    res:n=>n+' result'+(n===1?'':'s'),
+    nores:'No brand matches that search.',
+    noresSub:'Try the English or Korean spelling, or a shorter part of the name.',
+    footContact:['sales@asiabnc.co.kr','asiabnc.co.kr','Cosmoprof India 2026 · Mumbai'],
+    footNote:'ASIABNC Co., Ltd. — Korean beauty export and distribution. Prices, MOQ and product lines are quoted per brand on request.',
+    disc:'Availability reflects each brand\'s exclusive and master-distributor territories as recorded at the time of our meeting; the brand house confirms final terms. Brand names and marks belong to their respective owners.'
+  },
+  ko:{
+    bar:'인도 브랜드 포트폴리오 2026',
+    eyebrow:'브랜드 포트폴리오 · 2026년 12월',
+    h1:'카테고리로 정리한 인도 시장 K-뷰티 브랜드.',
+    sub:'아시아비엔씨가 인도에 공급할 수 있는 한국 화장품 브랜드를 카테고리별로 정리했습니다 — 헤어케어, 스킨케어, 메이크업, 더마, 뷰티 디바이스. 이 중 15개는 뭄바이 코스모프로프 인도 2026 현장에 함께 나옵니다.',
+    total:'인도 제안 가능 브랜드명',
+    cats:'제품 카테고리',
+    expo:'코스모프로프 인도 2026 참가',
+    top:c=>c+' — 가장 큰 카테고리',
+    meta:[['대상','인도 바이어·유통사·리테일러'],['기준일','2026년 12월 8일'],['작성','㈜아시아비엔씨'],['근거','2025~2026 브랜드 미팅 기록']],
+    note:['<b>수입 등록이 먼저입니다.</b> 인도로 수입되는 화장품은 CDSCO 화장품 수입 등록이 필요합니다. 이 포트폴리오에서 등록 이력이 확인된 브랜드는 태그 등 약 30개 제품군뿐이므로, 제안 전에 브랜드사에 등록 여부를 확인합니다.',
+          '브랜드사 여러 곳이 한 줄에 묶인 목록을 브랜드명으로 펼치면 146개입니다. 제품 라인·MOQ·가격표·샘플은 요청 시 제공합니다. 이 덱의 어떤 내용도 견적이 아니며, 독점 조건은 브랜드사와 개별 확인합니다.'],
+    search:'브랜드 검색',
+    all:'전체',
+    badge:'전시 참가 · 코스모프로프 인도 2026',
+    intro:{
+      hair:'샴푸·트리트먼트·헤어오일·두피 케어가 중심인 브랜드입니다.',
+      skin:'토너·세럼·크림·마스크·선케어까지, 이 포트폴리오에서 가장 큰 묶음입니다.',
+      makeup:'립·아이·치크·쿠션·베이스 등 색조 화장품입니다.',
+      derma:'민감성·여드름성·장벽 손상 피부를 위한 더마 화장품과 기능성 라인입니다. 약국·피부과 채널 성격입니다.',
+      device:'홈케어 미용기기입니다. 화장품이 아니라 기기입니다.'
+    },
+    res:n=>n+'개 결과',
+    nores:'해당하는 브랜드가 없습니다.',
+    noresSub:'영문·한글 표기나 이름의 일부로 다시 검색해 보세요.',
+    footContact:['sales@asiabnc.co.kr','asiabnc.co.kr','코스모프로프 인도 2026 · 뭄바이'],
+    footNote:'㈜아시아비엔씨 — K-뷰티 수출·유통. 가격·MOQ·제품 라인은 브랜드별로 요청 시 견적합니다.',
+    disc:'가능 여부는 미팅 당시 기록된 독점·총판 권역 기준이며 최종 조건은 브랜드사가 확정합니다. 브랜드명과 상표는 각 권리자에게 있습니다.'
+  }
+};
+
+const state = {lang:'en', q:'', tab:'all'};
+const $ = s=>document.querySelector(s);
+const esc = s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const T = ()=>TXT[state.lang];
+const catName = k=>{ const c=CATS.find(x=>x.k===k); return c ? c[state.lang] : k; };
+
+function card(b){
+  const en = state.lang==='en';
+  const nm = en ? b.en : b.ko;
+  const av = en ? b.ae : b.ak;
+  const img = CARDS[b.id];
+  const title = en ? b.ko : b.en;   /* the other-language name as tooltip */
+  let media = '';
+  if(img){
+    media = '<div class="logo"><img src="assets/logos/'+esc(img.f)+'" alt="'+esc(nm)+' logo" loading="lazy" decoding="async"'+(img.inv?' class="inv"':'')+' onerror="this.closest(\'.card\').classList.add(\'nologo\');this.parentNode.replaceWith(Object.assign(document.createElement(\'div\'),{className:\'wm\',textContent:this.alt.replace(/ logo$/,\'\')}))"></div>';
+  }
+  const nameRow = img ? '<div class="nm" title="'+esc(title)+'">'+esc(nm)+'</div>'
+                      : '<div class="wm" title="'+esc(title)+'">'+esc(nm)+'</div>';
+  const badge = b.t===1 ? '<span class="pill p1 badge">'+esc(T().badge)+'</span>' : '<span></span>';
+  return '<article class="card'+(img?'':' nologo')+'" data-cat="'+esc(b.cat)+'">'
+    + '<div class="top">'+badge+(b.m?'<span class="m">'+esc(b.m)+'</span>':'')+'</div>'
+    + media + nameRow
+    + '<div class="av">'+esc(av)+'</div></article>';
+}
+
+function render(){
+  const t = T();
+  document.documentElement.lang = state.lang;
+  $('#barTitle').textContent = t.bar;
+  $('#eyebrow').textContent = t.eyebrow;
+  $('#headline').textContent = t.h1;
+  $('#sub').textContent = t.sub;
+  $('#q').placeholder = t.search;
+
+  const counts = {all:DATA.length};
+  CATS.forEach(c=>{counts[c.k] = DATA.filter(d=>d.cat===c.k).length;});
+  const expo = DATA.filter(d=>d.t===1).length;
+  const top = CATS.reduce((a,c)=>counts[c.k]>counts[a.k]?c:a, CATS[0]);
+
+  $('#stats').innerHTML = [[DATA.length,t.total,1],[CATS.length,t.cats,0],[expo,t.expo,0],[counts[top.k],t.top(top[state.lang]),0]]
+    .map(([n,l,hi])=>'<div class="stat'+(hi===1?' hero-stat':'')+'"><b>'+n+'</b><i>'+esc(l)+'</i></div>').join('');
+
+  $('#meta').innerHTML = t.meta.map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>').join('');
+  $('#noteBody').innerHTML = t.note.map(p=>'<p>'+p+'</p>').join('');
+
+  const tabs = [['all',t.all]].concat(CATS.map(c=>[c.k,c[state.lang]]));
+  $('#tabs').innerHTML = tabs.map(([k,l])=>
+    '<button type="button" role="tab" data-tab="'+k+'"'+(state.tab===k?' class="on" aria-selected="true"':' aria-selected="false"')+'>'
+    + esc(l)+'<span class="n">'+counts[k]+'</span></button>').join('');
+
+  const q = state.q.trim().toLowerCase();
+  let html='';
+  if(q){
+    const hit = DATA.filter(b=>((b.en+' '+b.ko+' '+b.ae+' '+b.ak+' '+catName(b.cat)).toLowerCase()).includes(q));
+    html = '<section class="sec" style="padding-top:26px"><div class="sec-h"><div class="sec-t"><h2>'
+      + esc(t.res(hit.length)) + ' “' + esc(state.q.trim()) + '”</h2></div></div>'
+      + (hit.length? '<div class="grid">'+hit.map(card).join('')+'</div>'
+         : '<div class="empty"><b>'+esc(t.nores)+'</b>'+esc(t.noresSub)+'</div>') + '</section>';
+  } else {
+    const list = state.tab==='all' ? CATS : CATS.filter(c=>c.k===state.tab);
+    list.forEach(c=>{
+      const idx = CATS.findIndex(x=>x.k===c.k)+1;
+      html += '<section class="sec" id="sec-'+c.k+'"><div class="sec-h"><div class="sec-i">'+String(idx).padStart(2,'0')+'</div>'
+        + '<div class="sec-t"><h2>'+esc(c[state.lang])+'<span class="cnt">'+counts[c.k]+'</span></h2><p>'+esc(t.intro[c.k])+'</p></div></div>'
+        + '<div class="grid">'+DATA.filter(b=>b.cat===c.k).map(card).join('')+'</div></section>';
+    });
+  }
+  $('#main').innerHTML = html;
+
+  $('#footContact').innerHTML = t.footContact.map(x=>'<span>'+esc(x)+'</span>').join('');
+  $('#footNote').textContent = t.footNote;
+  $('#footDisc').textContent = t.disc;
+  $('#clr').hidden = !state.q;
+}
+
+$('#q').addEventListener('input', e=>{ state.q = e.target.value; render(); });
+$('#clr').addEventListener('click', ()=>{ state.q=''; $('#q').value=''; render(); $('#q').focus(); });
+$('#tabs').addEventListener('click', e=>{
+  const b = e.target.closest('button[data-tab]'); if(!b) return;
+  state.tab = b.dataset.tab; render();
+  const sec = document.getElementById('sec-'+state.tab);
+  if(sec) window.scrollTo({top: sec.getBoundingClientRect().top + window.scrollY - 186, behavior:'smooth'});
+});
+document.querySelector('.lang').addEventListener('click', e=>{
+  const b = e.target.closest('button[data-l]'); if(!b || b.dataset.l===state.lang) return;
+  state.lang = b.dataset.l;
+  document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('on', x.dataset.l===state.lang));
+  render();
+});
+render();
+</script>
+</body>
+</html>
